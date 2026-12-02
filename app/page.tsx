@@ -181,6 +181,14 @@ export default function Home() {
         ]
       },
       {
+        name: '商品雙模式檢索',
+        description: '以 Streamlit 打造的響應式商品目錄，提供兩條各自獨立的檢索路徑：文字端以不分大小寫的子字串比對商品名稱與描述，圖片端以 CLIP（clip-ViT-B-32）影像 embedding 搭配餘弦相似度實現以圖搜圖排序；預設瀏覽依有效日期由近到遠排序，並以徽章標示已過期與 3 個月內到期商品。',
+        tags: ['Python', 'Streamlit', 'CLIP', 'Computer Vision', 'Pandas', 'Scikit-learn'],
+        links: [
+          { label: 'View Source', url: 'https://github.com/laura-chou/keyword-image-search', isPrimary: true }
+        ]
+      },
+      {
         name: 'Mineral RAG',
         description: '基於 LLM 與 LangChain 的雙階段離線 RAG 系統，精準提取礦物專有名詞並檢索生成硬度、化學式等物理特性，支援 Streamlit 網頁與 CLI 介面。',
         tags: ['Python', 'LangChain', 'RAG', 'LLM', 'Streamlit'],
