@@ -304,44 +304,11 @@ export default function Home() {
 
       // 3. 互動小遊戲與樣式
       {
-        name: '遊戲後端 API',
-        description: (
-          <div>
-            <p>集中管理多款網頁小遊戲的後端服務，提供統一的資料存取、分數記錄與接口服務：</p>
-            <ul className="list-disc list-inside mt-1 ml-2 text-xs">
-              <li>怪獸終結者</li>
-              <li>搶救荷包大作戰</li>
-              <li>象棋記憶大賽</li>
-            </ul>
-          </div>
-        ),
-        tags: ['Node.js', 'Express', 'RESTful API'],
+        name: 'Pocket Arcade',
+        description: '網頁小遊戲合集的 Monorepo 專案。透過 npm workspaces 統一管理各前端應用，共用一套 Express + Mongoose 打造的分數、排行榜與彩券 API；整合 Jest 測試與 GitHub Actions，實現自動化建置並部署至 GitHub Pages。',
+        tags: ['JavaScript', 'TypeScript', 'Express', 'MongoDB', 'Monorepo', 'GitHub Actions'],
         links: [
-          { label: 'API Source', url: 'https://github.com/laura-chou/game-api', isPrimary: true }
-        ]
-      },
-      {
-        name: '怪獸終結者',
-        description: '點擊攻擊怪物的互動網頁遊戲，怪物具備血量條與狀態轉變，擊敗後自動晉級至更高等級關卡。',
-        tags: ['JavaScript', 'HTML5', 'CSS3'],
-        links: [
-          { label: 'View Source', url: 'https://github.com/laura-chou/hit-monsters', isPrimary: true }
-        ]
-      },
-      {
-        name: '搶救荷包大作戰',
-        description: '時間限制收集掉落鈔票的累積計分遊戲，設計隨機掉落的增時道具與彩券事件，增加遊玩趣味。',
-        tags: ['JavaScript', 'HTML5 Canvas', 'Game Loop'],
-        links: [
-          { label: 'View Source', url: 'https://github.com/laura-chou/rescue-money', isPrimary: true }
-        ]
-      },
-      {
-        name: '象棋記憶大賽',
-        description: '翻牌配對相同象棋棋子的益智遊戲，結合記憶力考驗與消除回饋機制。',
-        tags: ['JavaScript', 'CSS3 Flip', 'DOM Manipulation'],
-        links: [
-          { label: 'View Source', url: 'https://github.com/laura-chou/turn-chess', isPrimary: true }
+          { label: 'View Source', url: 'https://github.com/laura-chou/pocket-arcade', isPrimary: true }
         ]
       },
       {
